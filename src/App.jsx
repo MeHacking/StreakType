@@ -4,6 +4,7 @@ import './App.css'
 import { lessons } from './lessons'
 import LessonList from './components/LessonList/LessonList'
 import TypingArea from './components/TypingArea/TypingArea'
+import Keyboard from './components/Keyboard/Keyboard'
 
 function App() {
   const [selectedLesson, setSelectedLesson] = useState(null);
@@ -19,6 +20,7 @@ function App() {
         ) : (
           <>
             <TypingArea lesson={selectedLesson} onBack={() => setSelectedLesson(null)} />
+            <Keyboard></Keyboard>
           </>
         )}
 
